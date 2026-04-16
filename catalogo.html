@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Nuestro Catálogo - CAMPUS IRMITA</title>
+
+    <img src="imagen/shopping-cart.svg" alt="carrito de compras" style="width:15px;">
+    <link rel="stylesheet" href="css/estilos.css">
+    <style>
+        .grid-catalogo {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .producto-item {
+            text-align: center;
+            border-top: 4px solid var(--azul-primario);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Catálogo de Productos</h1>
+
+        <button class="btn-principal">Talla</button>
+        <button class="btn-principal">color</button>
+        <button class="btn-principal">precio</button>
+
+    </header>
+
+    <div class="contenedor">
+        <section class="grid-catalogo">
+            <div class="tarjeta producto-item">
+                <img src="imagen/short.png.jpg" alt="estilo" style="width:15px;">
+                <button class="btn-principal">oferta</button>
+                <h3>short</h3>
+                <p>Q200.00</p>
+                <img src="imagen/shopping-cart.svg" alt="carrito de compras" style="width:15px;">
+                <button class="btn-principal">lo mas vendido</button>
+
+                <p> short de alta calidad</p>
+            </div>
+
+            <div class="tarjeta producto-item">
+                <img src="imagen/pantalon-damas.jpg" alt="pantalones para dama" style="width:15px;">
+                <button class="btn-principal">oferta</button>
+                <h3> Pantalones para damas</h3>
+                <p>Q120.00</p>
+                <img src="imagen/shopping-cart.svg" alt="carrito de compras" style="width:15px;">
+                <button class="btn-principal">oferta</button>
+
+                <p> diferentes estanderes de pantalones </p>
+            </div>
+
+            <div class="tarjeta producto-item">
+                <img src="imagen/blusas-damas.png.jpg" alt="blusas" style="width:15px;">
+                <button class="btn-principal">oferta</button>
+                <h3>Blusas para damas</h3>
+                <p>Q150.00</p>
+                <img src="imagen/shopping-cart.svg" alt="carrito de compras" style="width:15px;">
+                <button class="btn-principal">a credito</button>
+                <p>En OFERTA blusas con diferentes estilos a su mejor precio</p>
+            </div>
+
+            <div class="tarjeta producto-item">
+                <img src="imagen/chaqeta-dama.jpg" alt="Chaquetas" style="width:15px;">
+                <h3>chaquetas </h3>
+                <p>Q100.00</p>
+                <img src="imagen/shopping-cart.svg" alt="carrito de compras" style="width:15px;">
+                <button class="btn-principal">lo mas recomendado</button>
+                <p>chaquetas a su mayor calidad</p>
+            </div>
+
+            <div class="tarjeta producto-item">
+                <img src="imagen/suter.png.jpg" alt="sueter" style="width:150px;">
+                <h3>sueter </h3>
+                <p>Q100.00</p>
+                <img src="imagen/shopping-cart.svg" alt="carrito de compras" style="width:15px;">
+                <button class="btn-principal">lo mas recomendado</button>
+                <p>¡sueteres a su mayor calidad¡</p>
+            </div>
+
+
+            <div class="tarjeta producto-item">
+                <img src="imagen/vestidos2026-damas.jpg" alt="vestidos" style="width:15px;">
+                <h3>vestidos</h3>
+
+                <p>Q120.00</p>
+                <img src="imagen/shopping-cart.svg" alt="carrito de compras" style="width:15px;">
+                <button class="btn-principal">oferta</button>
+                <p>¡vestidos lo mas recomendado!</p>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,39 @@
+@media (max-width: 599px) {
+    .header-flex {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        flex-direction: column;
+
+        text-align: center;
+        gap: 10px;
+    }
+
+    .grid-productos {
+        grid-template-columns: 1fr;
+
+    }
+}
+
+
+@media (min-width: 600px) and (max-width: 1023px) {
+    .grid-productos {
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+}
+
+
+@media (min-width: 1024px) {
+    .contenedor {
+        width: 90%;
+        max-width: 1200px;
+    }
+
+    .grid-productos {
+        grid-template-columns: repeat(4, 1fr);
+
+    }
+}
